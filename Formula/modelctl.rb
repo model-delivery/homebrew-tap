@@ -3,7 +3,6 @@
 class Modelctl < Formula
   desc "Self-hosted registry and Hugging Face mirror for AI models and datasets"
   homepage "https://model.delivery"
-  version "0.5.0"
   license "Apache-2.0"
 
   on_macos do
