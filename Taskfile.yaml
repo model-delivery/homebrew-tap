@@ -1,0 +1,31 @@
+version: "3"
+
+# Every repeated command lives here. Prefer `task <name>` over raw commands.
+
+tasks:
+  default:
+    desc: Run every check
+    cmds:
+      - task: check
+
+  check:
+    desc: Everything that must pass before a commit (no network, no Homebrew)
+    cmds:
+      - task: line-endings
+      - task: test
+
+  line-endings:
+    desc: Every tracked text file uses LF
+    cmd: test -z "$(git ls-files --eol | grep 'i/crlf')" || (git ls-files --eol | grep 'i/crlf' && exit 1)
+
+  test:
+    desc: Check the script that writes the formula, from a saved checksums.txt
+    cmd: bash scripts/test.sh
+
+  update:
+    desc: "Write the formula for a released version: task update -- 0.5.0"
+    cmd: bash scripts/update.sh {{.CLI_ARGS}}
+
+  brew:
+    desc: Install, test and audit the formula with Homebrew, as a throwaway tap (needs Homebrew and the network)
+    cmd: bash scripts/brew-check.sh
