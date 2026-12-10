@@ -41,7 +41,7 @@ jobs:
             version="$(gh api repos/model-delivery/registry/releases/latest --jq .tag_name)"
           fi
           version="${version#v}"
-          current="$(sed -n 's/^  version "\(.*\)"$/\1/p' Formula/modelctl.rb)"
+          current="$(bash scripts/formula-version.sh)"
           echo "formula: $current, wanted: $version"
           echo "version=$version" >> "$GITHUB_OUTPUT"
           if [ "$version" = "$current" ]; then
