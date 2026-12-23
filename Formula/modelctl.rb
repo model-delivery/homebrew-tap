@@ -7,23 +7,23 @@ class Modelctl < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/model-delivery/registry/releases/download/v0.8.2/modelctl_0.8.2_darwin_arm64.tar.gz"
-      sha256 "13915385407c137953f4faf343a7db3ce2bb76384e49f442d88a92c931b32eb1"
+      url "https://github.com/model-delivery/registry/releases/download/v0.9.0/modelctl_0.9.0_darwin_arm64.tar.gz"
+      sha256 "d152d0526778ec3b5ce6db8255676d246690a9484900ae7ad6d2f2c89a51e7d7"
     end
     on_intel do
-      url "https://github.com/model-delivery/registry/releases/download/v0.8.2/modelctl_0.8.2_darwin_amd64.tar.gz"
-      sha256 "231b70f5119240e4c9b3caee3e70688d6b4e1dc4b5e290d3ba4042e05b0ade9c"
+      url "https://github.com/model-delivery/registry/releases/download/v0.9.0/modelctl_0.9.0_darwin_amd64.tar.gz"
+      sha256 "cb261bcb362943a47b79876e716fd977a5953d3efb22dfba41cc1c4ffc457dd9"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/model-delivery/registry/releases/download/v0.8.2/modelctl_0.8.2_linux_arm64.tar.gz"
-      sha256 "64acbb969f014a2ef5fb806309156110db5f657d6ec411d620f953246b9f24c3"
+      url "https://github.com/model-delivery/registry/releases/download/v0.9.0/modelctl_0.9.0_linux_arm64.tar.gz"
+      sha256 "4694e693537a203283c23d8842c66a131f1ca92f57bc77b6c9a5cfb7145837e2"
     end
     on_intel do
-      url "https://github.com/model-delivery/registry/releases/download/v0.8.2/modelctl_0.8.2_linux_amd64.tar.gz"
-      sha256 "af79fa1ebdd069e78fa2379b19dd446cef55e2faef2c3ba7326e895bf05941b0"
+      url "https://github.com/model-delivery/registry/releases/download/v0.9.0/modelctl_0.9.0_linux_amd64.tar.gz"
+      sha256 "4cb1517d6c30d50d17c2339e7cdfdd9d192f480e677486d573a8b1a7cbd098c1"
     end
   end
 
